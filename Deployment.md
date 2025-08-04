@@ -67,9 +67,3 @@ java -jar target/recommendation-service.jar
 
 ---
 
-## 7 Рекомендации для продакшн
-
-- Использовать Nginx как reverse-proxy и SSL-терминацию
-- Задать SPRING_PROFILES_ACTIVE=prod
-- Настроить логирование (logback) и мониторинг (например, Prometheus + Grafana)
-- Ограничить доступ к H2 Console в продакшн-среде (отключить или зафайрволлить)
