@@ -1,4 +1,4 @@
-# 🚀 Развёртывание Recommendation Service
+# Развёртывание Recommendation Service
 
 ## 1 Требуемые сервисы
 Для работы приложения необходимы:
