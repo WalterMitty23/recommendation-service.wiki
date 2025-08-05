@@ -10,8 +10,7 @@
 | RQ-004  | Функцион.  | RecommendationRuleSet                            | [#6](https://github.com/WalterMitty23/recommendation-service/issues/6) | To Do      |
 | RQ-007  | Функцион.  | Репозиторий на JdbcTemplate                      | [#7](https://github.com/WalterMitty23/recommendation-service/issues/7) | To Do      |
 | RQ-008  | Функцион.  | REST-контроллер                                  | [#8](https://github.com/WalterMitty23/recommendation-service/issues/8) | To Do      |
-| RQ-005  | Функцион.  | CRUD для динамических правил (/rule)            | _нет issue_                                                            | Not Created |
-| RQ-006  | Функцион.  | Интеграция с Telegram-ботом                      | _нет issue_                                                            | Not Created |
-| NF-001  | Нефункц.   | Ответ API ≤ 500 мс                               | _нет issue_                                                            | Not Linked |
-| NF-002  | Нефункц.   | Кеширование SQL-запросов                         | _нет issue_                                                            | Not Linked |
-| NF-003  | Нефункц.   | Логирование вызовов и ошибок                     | _нет issue_                                                            | Not Linked |
+| RQ-005  | Функцион.  | CRUD для динамических правил (/rule)            | [#9](https://github.com/WalterMitty23/recommendation-service/issues/9) | To Do      |
+| RQ-006  | Функцион.  | Интеграция с Telegram-ботом                      | [#10](https://github.com/WalterMitty23/recommendation-service/issues/10)| To Do     |
+| NF-001  | Нефункц.   | Ответ API ≤ 500 мс                               | [#11](https://github.com/WalterMitty23/recommendation-service/issues/11)| To Do     |
+| NF-002  | Нефункц.   | Кеширование SQL-запросов                         | [#12](https://github.com/WalterMitty23/recommendation-service/issues/12)| To Do     |
