@@ -10,4 +10,4 @@ Recommendation Service — это Spring Boot приложение для пер
 - Чёткий REST API: `GET /recommendation/{user_id}`.
 - Конфигурации (ID и описания продуктов) вынесены в `application.yml`.
 
-[Перейти к требованиям →](Requirements)
+[Перейти к требованиям →](https://github.com/WalterMitty23/recommendation-service/wiki/Requirements-(%D0%A2%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F))
